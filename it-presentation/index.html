@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GODOT BRAINROT TV 🧠 | Group 1-C</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/css/archivo-black@latest/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/css/space-grotesk@latest/index.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#FDF4E3;--ink:#1B1820;--mut:#4A4550;--yel:#FFD02F;--pink:#FF90E8;--cyan:#9FF3FF;--grn:#8FE388;--pur:#C9A7FF;--org:#FFA453;--red:#FF6B57;--bd:3px solid var(--ink);--sh:7px 7px 0 var(--ink)}
+html{scroll-behavior:smooth}
+body{font-family:'Space Grotesk',sans-serif;background:var(--bg) radial-gradient(rgba(27,24,32,.08) 1.5px,transparent 1.6px);background-size:24px 24px;color:var(--ink);line-height:1.6;overflow-x:hidden}
+h1,h2,h3{font-family:'Archivo Black',sans-serif;text-transform:uppercase;line-height:1.05}
+::selection{background:var(--ink);color:var(--yel)}
+.topbar{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:var(--bd);display:flex;align-items:center;justify-content:space-between;padding:12px 20px}
+.logo{font-family:'Archivo Black';background:#fff;border:var(--bd);box-shadow:4px 4px 0 var(--ink);padding:8px 14px;text-decoration:none;color:var(--ink);font-size:.95rem}
+.aura{font-family:'Archivo Black';background:var(--yel);border:var(--bd);box-shadow:4px 4px 0 var(--ink);padding:8px 14px;cursor:pointer;font-size:.9rem;transition:.12s}
+.aura:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.aura.pop{animation:pop .25s}
+@keyframes pop{50%{transform:scale(1.15) rotate(-3deg)}}
+.hero{padding:60px 20px 40px;text-align:center;position:relative}
+.kick{display:inline-block;background:var(--pink);border:var(--bd);box-shadow:4px 4px 0 var(--ink);padding:8px 16px;font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:.8rem;transform:rotate(-2deg)}
+.hero h1{font-size:clamp(2.6rem,8vw,6rem);margin:24px 0 10px}
+.stick{display:inline-block;background:var(--yel);border:var(--bd);box-shadow:8px 8px 0 var(--ink);padding:6px 20px;transform:rotate(-1deg)}
+.sub{max-width:680px;margin:18px auto 30px;font-size:1.1rem;font-weight:500;color:var(--mut)}
+.sub strong{color:var(--ink)}
+.door{display:grid;grid-template-columns:1fr 1fr;gap:22px;max-width:760px;margin:0 auto}
+@media(max-width:640px){.door{grid-template-columns:1fr}}
+.door a{display:block;border:var(--bd);box-shadow:8px 8px 0 var(--ink);padding:26px 20px;text-decoration:none;color:var(--ink);transition:.15s;background:#fff}
+.door a:hover{transform:translate(-4px,-4px);box-shadow:12px 12px 0 var(--ink)}
+.door a b{display:inline-block;font-family:'Archivo Black';border:3px solid var(--ink);padding:4px 12px;box-shadow:3px 3px 0 var(--ink);margin-bottom:14px;font-size:.9rem}
+.door h2{font-size:1.3rem;margin-bottom:8px}
+.door p{font-size:.92rem;font-weight:500;color:var(--mut)}
+.d1{background:var(--cyan)}.d1 b{background:var(--yel)}
+.d2{background:var(--pink)}.d2 b{background:var(--grn)}
+.float{position:absolute;font-size:2rem;animation:fl 5s ease-in-out infinite;user-select:none}
+@keyframes fl{50%{transform:translateY(-16px) rotate(12deg)}}
+.f1{top:12%;left:6%}.f2{top:20%;right:8%;animation-delay:1s}.f3{bottom:8%;left:10%;animation-delay:2s}.f4{bottom:14%;right:12%;animation-delay:.5s}
+.marquee{border-block:var(--bd);background:var(--yel);overflow:hidden;padding:12px 0}
+.mt{display:flex;width:max-content;animation:mq 22s linear infinite}
+.mt div{display:flex;white-space:nowrap}
+.mt span{font-family:'Archivo Black';text-transform:uppercase;padding:0 18px;font-size:1rem}
+@keyframes mq{to{transform:translateX(-50%)}}
+.sec{padding:70px 20px;max-width:1100px;margin:0 auto}
+.sec>h2{font-size:clamp(1.6rem,5vw,2.6rem);text-align:center;margin-bottom:10px}
+.sec .note{text-align:center;font-weight:700;color:var(--mut);margin-bottom:30px;max-width:700px;margin-left:auto;margin-right:auto}
+.intro-card{border:var(--bd);box-shadow:var(--sh);background:#fff;padding:26px;margin-bottom:26px}
+.intro-card img{width:100%;max-height:220px;object-fit:cover;border:var(--bd);margin-bottom:18px}
+.intro-card p{font-weight:500;color:var(--mut);margin-bottom:12px}
+.intro-card p strong{color:var(--ink)}
+.g-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.g-card{border:var(--bd);box-shadow:var(--sh);background:#fff;padding:20px;transition:.15s}
+.g-card:hover{transform:translate(-3px,-3px);box-shadow:10px 10px 0 var(--ink)}
+.g-card h3{font-size:.95rem;background:var(--pink);display:inline-block;border:2.5px solid var(--ink);box-shadow:3px 3px 0 var(--ink);padding:5px 10px;margin-bottom:12px}
+.g-card:nth-child(3n+2) h3{background:var(--cyan)}
+.g-card:nth-child(3n) h3{background:var(--yel)}
+.g-card p{font-size:.93rem;font-weight:500;color:var(--mut)}
+.g-card p strong{color:var(--ink)}
+.m-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.meme{border:var(--bd);box-shadow:var(--sh);background:#fff;padding:14px;transition:.15s}
+.meme:hover{transform:translate(-3px,-3px) rotate(-1deg);box-shadow:10px 10px 0 var(--ink)}
+.meme img{width:100%;height:230px;object-fit:cover;border:var(--bd);background:var(--bg)}
+.meme figcaption{margin-top:12px;font-weight:700;font-size:.9rem}
+.disclaim{text-align:center;margin-top:26px;font-weight:700;color:var(--mut)}
+.tv{border:var(--bd);box-shadow:12px 12px 0 var(--ink);background:#000;aspect-ratio:16/9;max-width:900px;margin:0 auto}
+.tv iframe{width:100%;height:100%;border:0;display:block}
+.remote{max-width:900px;margin:22px auto 0;border:var(--bd);box-shadow:var(--sh);background:#fff;padding:20px}
+.remote h3{font-size:.95rem;margin-bottom:12px}
+.r-row{display:flex;gap:12px;flex-wrap:wrap}
+.r-row input{flex:1;min-width:220px;border:var(--bd);padding:12px;font:inherit;font-weight:700;background:var(--bg)}
+.r-row input:focus{outline:3px dashed var(--ink);outline-offset:2px}
+.btn{font-family:'Archivo Black';text-transform:uppercase;font-size:.8rem;border:var(--bd);box-shadow:4px 4px 0 var(--ink);padding:12px 16px;cursor:pointer;background:var(--grn);transition:.12s}
+.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.chip{border:2.5px solid var(--ink);box-shadow:3px 3px 0 var(--ink);padding:7px 12px;font-weight:700;font-size:.82rem;cursor:pointer;background:var(--cyan)}
+.chip:nth-child(2){background:var(--pink)}.chip:nth-child(3){background:var(--yel)}.chip:nth-child(4){background:var(--pur)}
+.hint{margin-top:12px;font-size:.85rem;font-weight:700;color:var(--mut)}
+footer{border-top:var(--bd);background:#fff;padding:30px 20px;text-align:center}
+footer p{font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:.8rem;color:var(--mut)}
+footer a{color:var(--ink)}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <a class="logo" href="#top">🧠 BRAINROT // GODOT</a>
+  <button class="aura" id="auraBtn" title="click for aura">AURA: <span id="auraVal">0</span> ✨</button>
+</header>
+
+<section class="hero" id="top">
+  <span class="float f1">💀</span><span class="float f2">🧠</span><span class="float f3">🗿</span><span class="float f4">⚡</span>
+  <span class="kick">Group 1-C • BSIT-T294 • no cap fr fr</span>
+  <h1>C++ GODOT ENGINE<br><span class="stick">but it's brainrot</span></h1>
+  <p class="sub">the case study ate and left no crumbs. <strong>V1</strong> = OG slide deck, <strong>V2</strong> = fully locked-in worksheet edition. both got that W content, ong.</p>
+  <div class="door">
+    <a class="d1" href="./v1/"><b>V1</b><h2>The OG Deck 🗿</h2><p>slide-deck edition. sigma slides, zero filler. lowkey the classic.</p></a>
+    <a class="d2" href="./v2/"><b>V2</b><h2>Fully Locked In 🔥</h2><p>full worksheet edition. evidence, table, recommendations. +1000 aura.</p></a>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="mt">
+    <div><span>skibidi C++ ★</span><span>16ms frame budget (sigma) ★</span><span>W rizz = Vulkan interop ★</span><span>don't let it fanum tax ur FPS ★</span><span>GDScript = NPC speed 💀 ★</span><span>it's giving native machine code ★</span></div>
+    <div><span>skibidi C++ ★</span><span>16ms frame budget (sigma) ★</span><span>W rizz = Vulkan interop ★</span><span>don't let it fanum tax ur FPS ★</span><span>GDScript = NPC speed 💀 ★</span><span>it's giving native machine code ★</span></div>
+  </div>
+</div>
+
+<!-- ============ FILIPINO GROUP INTRO ============ -->
+<section class="sec">
+  <h2>🇵 Group 1-C: Introduksyon</h2>
+  <p class="note">kamusta, Sir Clifford at mga ka-class! eto po kami — sa meme form, kasi yan ang love language namin.</p>
+  <div class="intro-card">
+    <img src="https://image.qwenlm.ai/public_source/f94e5575-5c1d-452f-9e61-146d145fda52/3cee68d36-c23a-4565-b852-4d8cca5eedd83785.png" alt="Group project sun meme" loading="lazy">
+    <p><strong>Kami ang Group 1-C</strong> — anim na estudyante, isang pangarap: ma-deploy ang C++ case study bago maubos ang aura. Sa group chat namin: <strong>99+ messages</strong>, 90% memes, 9% "send na guys", 1% actual work (yun yung buong site na 'to, by the way).</p>
+    <p>Ang theme ng collaboration namin: <strong>"layered system"</strong> — parang Godot, may core na nagbubuhat, may scripting layer na nagre-reply ng "👍", at may extension layer na biglang mawawala pag may due na. Charot. Solid kami. 😤</p>
+  </div>
+  <div class="g-grid">
+    <div class="g-card"><h3>Val Ian T. Dandasan</h3><p><strong>The Documentation Slayer 🗿</strong> — binasa niya ang buong Godot docs. twice. pag sinabing "n.d.-a", may feeling na agad siya.</p></div>
+    <div class="g-card"><h3>Jessie James Bote</h3><p><strong>Chief Rizz Officer 😏</strong> — "language choice is a constraint-management exercise" — sabi niya, habang pinipili niya kung saan kakain sa meeting.</p></div>
+    <div class="g-card"><h3>Justin Mattew Jamero</h3><p><strong>Human Profiler ⏱️</strong> — alam niya kung nasaan ang bottleneck. (hint: sa group chat, siya ang bottleneck ng replies.)</p></div>
+    <div class="g-card"><h3>Stephen Clark Acao</h3><p><strong>Unified Core Defender 🛡️</strong> — "efficiency and risk are both effects of centralization" — sabi niya, tapos siya pa rin nag-push ng lahat ng commits. centralized talaga.</p></div>
+    <div class="g-card"><h3>Jossie Pepito</h3><p><strong>Careful Programmer 🐛</strong> — "mistakes can affect the whole system" — kaya triple-check bago mag-push. minsan quadruple. minsan hindi na natutuloy ang push.</p></div>
+    <div class="g-card"><h3>Nashon Shem Santua</h3><p><strong>Aura Farmer ✨</strong> — pumunta ng isang meeting, +1000 aura. rare spawn. shiny. hindi mahuhuli ulit hanggang finals.</p></div>
+  </div>
+  <p class="disclaim">* joke lang mga beshie, love you all! 💖 walang member ang naiwan (maliban sa wifi ni Justin).</p>
+</section>
+
+<!-- ============ MEME GALLERY ============ -->
+<section class="sec">
+  <h2>🧠 Meme Gallery (research-based 💅)</h2>
+  <p class="note">scientific documentation ng buong semester namin. peer-reviewed ng group chat.</p>
+  <div class="m-grid">
+    <figure class="meme"><img src="https://image.qwenlm.ai/public_source/f94e5575-5c1d-452f-9e61-146d145fda52/4cee68d36-c23a-4565-b852-4d8cca5eedd81959.png" alt="studying underwater meme" loading="lazy"><figcaption>me reviewing the C++ case study at 3AM, dalawang oras bago ang deadline 🌊</figcaption></figure>
+    <figure class="meme"><img src="https://image.qwenlm.ai/public_source/f94e5575-5c1d-452f-9e61-146d145fda52/3cee68d36-c23a-4565-b852-4d8cca5eedd88626.png" alt="all hustle no muscle meme" loading="lazy"><figcaption>ang group chat pagkatapos i-assign ang tasks 💪🚫</figcaption></figure>
+    <figure class="meme"><img src="https://image.qwenlm.ai/public_source/f94e5575-5c1d-452f-9e61-146d145fda52/1cee68d36-c23a-4565-b852-4d8cca5eedd84925.png" alt="minecraft 360 jump meme" loading="lazy"><figcaption>pag may nagsabing "simple lang yan, isang HTML lang" sa meeting 🗡️</figcaption></figure>
+    <figure class="meme"><img src="https://image.qwenlm.ai/public_source/f94e5575-5c1d-452f-9e61-146d145fda52/0cee68d36-c23a-4565-b852-4d8cca5eedd88748.png" alt="minecraft parkour part 1 meme" loading="lazy"><figcaption>ang website nung hinati sa PART 1 at PART 2… part 7 na ata tayo beh 💀</figcaption></figure>
+    <figure class="meme"><img src="https://image.qwenlm.ai/public_source/f94e5575-5c1d-452f-9e61-146d145fda52/4cee68d36-c23a-4565-b852-4d8cca5eedd87647.png" alt="wrong hole mojang minecraft meme" loading="lazy"><figcaption>me sa GitHub: nag-commit sa maling branch. ulit. 💀</figcaption></figure>
+    <figure class="meme"><img src="https://image.qwenlm.ai/public_source/f94e5575-5c1d-452f-9e61-146d145fda52/2cee68d36-c23a-4565-b852-4d8cca5eedd89120.png" alt="chatgpt humor meme" loading="lazy"><figcaption>us asking AI to rewrite the site. attempt #7. no thoughts, head empty 🤖</figcaption></figure>
+  </div>
+</section>
+
+<!-- ============ BRAINROT TV ============ -->
+<section class="sec">
+  <h2>📺 Brainrot Study Stream</h2>
+  <p class="note">background gameplay para talagang pumasok ang information. scientifically proven* <em>(*hindi)</em></p>
+  <div class="tv"><iframe id="tvFrame" autoplay loop muted playsinline src="resource/rickroll.mp4" title="brainrot stream" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+  <div class="remote">
+    <h3>🎛️ The Remote (palitan ang stream)</h3>
+    <div class="r-row">
+      <input id="vidInput" type="text" placeholder="paste ANY youtube URL / live link here…">
+      <button class="btn" id="vidGo">beam it 📡</button>
+    </div>
+    <div class="chips">
+      <span class="chip" data-v="dQw4w9WgXcQ">😏 mandatory rickroll</span>
+      <span class="chip" data-v="jfKfPfyJRdk">🎧 lofi girl (24/7 live)</span>
+      <span class="chip" data-v="9bZkp7q19f0">🐴 gangnam (ancient meme)</span>
+      <span class="chip" data-v="kJQP7kiw5Fk"> despacito (ohio mix)</span>
+    </div>
+    <p class="hint">gust mo ng minecraft parkour brainrot live? search "minecraft parkour brainrot live" sa yt, copy ang link, paste dito, tapos beam it. subway surfers is banned here 💅</p>
+  </div>
+</section>
+
+<!-- ============ GLOSSARY ============ -->
+<section class="sec">
+  <h2>🧠 Brainrot → Actual Facts</h2>
+  <p class="note">translation service para sa mga gen-z na gustong pumasa. totoo lahat ng facts sa baba, promise.</p>
+  <div class="g-grid">
+    <div class="g-card"><h3>W RIZZ</h3><p>C++'s <strong>seamless interoperability</strong> with Vulkan, DirectX &amp; OpenGL. it pulls the graphics APIs fr.</p></div>
+    <div class="g-card"><h3>SIGMA GRINDSET</h3><p>The <strong>16ms frame budget</strong> for 60fps. the engine wakes up, renders frames, grinds. no days off.</p></div>
+    <div class="g-card"><h3>OHIO MOMENT 💀</h3><p>A <strong>memory leak / dangling pointer</strong>. one L in the core = whole engine crashes. caught in 4K.</p></div>
+    <div class="g-card"><h3>FANUM TAX</h3><p><strong>Platform-specific code</strong> stealing ur time. every extra platform = more maintenance cost. rude.</p></div>
+    <div class="g-card"><h3>+1000 AURA</h3><p><strong>Native machine code.</strong> no VM overhead, direct memory control. absolutely ate the frame budget.</p></div>
+    <div class="g-card"><h3>TOUCH GRASS</h3><p>Our recommendation: <strong>prototype in GDScript first</strong>, profile, THEN optimize. don't over-engineer, bestie.</p></div>
+  </div>
+</section>
+
+<div class="marquee" style="background:var(--pink)" aria-hidden="true">
+  <div class="mt">
+    <div><span>we're so back ★</span><span>it's over (if frames drop) ★</span><span>group 1-C ate ★</span><span>sir. clifford baguio +1000 aura ★</span><span>submitted aug 20, 2026 ★</span></div>
+    <div><span>we're so back ★</span><span>it's over (if frames drop) ★</span><span>group 1-C ate ★</span><span>sir. clifford baguio +1000 aura ★</span><span>submitted aug 20, 2026 ★</span></div>
+  </div>
+</div>
+
+<footer>
+  <p>group 1-C • BSIT-T294 • godot brainrot tv • 2026</p>
+  <p style="margin-top:8px;">seryoso na version → <a href="./v1/">v1</a> / <a href="./v2/">v2</a> (pang-presentation kay sir)</p>
+</footer>
+
+<script>
+var aura=0,ab=document.getElementById('auraBtn'),av=document.getElementById('auraVal');
+ab.addEventListener('click',function(){aura+=Math.floor(Math.random()*50)+50;av.textContent=aura;ab.classList.remove('pop');void ab.offsetWidth;ab.classList.add('pop');});
+var frame=document.getElementById('tvFrame');
+function loadVid(id){frame.src='https://www.youtube-nocookie.com/embed/'+id+'?rel=0';}
+function parseYT(s){s=s.trim();if(/^[\w-]{11}$/.test(s))return s;var m=s.match(/(?:youtu\.be\/|[?&]v=|\/live\/|\/embed\/|\/shorts\/)([\w-]{11})/);return m?m[1]:null;}
+document.getElementById('vidGo').addEventListener('click',function(){var id=parseYT(document.getElementById('vidInput').value);if(id){loadVid(id);}else{alert('💀 that link is NOT it. paste a real youtube URL.');}});
+document.getElementById('vidInput').addEventListener('keydown',function(e){if(e.key==='Enter')document.getElementById('vidGo').click();});
+document.querySelectorAll('.chip').forEach(function(c){c.addEventListener('click',function(){loadVid(c.getAttribute('data-v'));});});
+</script>
+</body>
+</html>
